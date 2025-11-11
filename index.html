@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saúde e Bem-Estar🌸</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* 🌈 Estilo colorido e suave */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #fdfcfb;
+            color: #333;
+            line-height: 1.7;
+            margin: 0;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            text-align: center;
+            background: linear-gradient(135deg, #b3e5fc, #ffe0b2, #c8e6c9);
+            color: #2e3b2e;
+            padding: 2rem 1rem;
+            animation: fadeIn 1.5s ease;
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            background: #f3e5f5;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul li a {
+            display: block;
+            padding: 1rem;
+            color: #4a148c;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            background: #ce93d8;
+            color: white;
+            transition: 0.3s;
+        }
+
+        .section {
+            padding: 3rem 10%;
+            max-width: 900px;
+            margin: auto;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        h2 {
+            color: #6a1b9a;
+        }
+
+        .tips {
+            background: #fff3e0;
+            border-left: 5px solid #ffb74d;
+            padding: 1rem;
+            margin-top: 1rem;
+            font-style: italic;
+        }
+
+        footer {
+            text-align: center;
+            background: linear-gradient(90deg, #c8e6c9, #ffe0b2, #f8bbd0);
+            color: #2e3b2e;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+            animation: fadeIn 2s ease;
+        }
+
+        /* 🌸 Interativo */
+        #teste-bemestar {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        #resultado-teste {
+            margin-top: 1rem;
+            font-weight: bold;
+            color: #4a148c;
+        }
+
+        button {
+            background: linear-gradient(135deg, #81d4fa, #ba68c8);
+            border: none;
+            padding: 0.7rem 1.5rem;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        button:hover {
+            background: linear-gradient(135deg, #64b5f6, #ab47bc);
+            transition: 0.3s;
+        }
+
+        #mensagem-dia {
+            background: #fff;
+            border-radius: 10px;
+            padding: 1rem;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            font-style: italic;
+            color: #6a1b9a;
+        }
+
+        .voltar-topo {
+            display: block;
+            text-align: center;
+            margin-top: 2rem;
+            color: #4a148c;
+            text-decoration: none;
+        }
+
+        .voltar-topo:hover {
+            text-decoration: underline;
+        }
+
+        /* 🌸 Imagem ilustrativa */
+        .imagem-bemestar {
+            text-align: center;
+            margin: 2rem 0;
+        }
+
+        .imagem-bemestar img {
+            max-width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.5s ease;
+        }
+
+        .imagem-bemestar img:hover {
+            transform: scale(1.03);
+        }
+
+        /* ✨ Animações */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1> ODS 3 - Saúde e Bem-Estar🌸</h1>
+        <p>Viva com equilíbrio entre corpo, mente e espírito 💫</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#oque-e">O que é</a></li>
+            <li><a href="#causas">Causas</a></li>
+            <li><a href="#como-conseguir">Como conquistar</a></li>
+            <li><a href="#oque-ajuda">Como ajuda</a></li>
+            <li><a href="#teste">Teste</a></li>
+            <li><a href="#mensagem">Mensagem</a></li>
+            <li><a href="#inspiracao">Inspiração</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+       <!-- O que é -->
+<section id="oque-e" class="section">
+    <h2>O que é Saúde e Bem-Estar?</h2>
+    <p>Saúde e bem-estar não significam apenas estar sem doenças, mas viver em harmonia com quem você é. 
+    É cuidar do corpo, da mente e das emoções. É acordar com vontade de cuidar de si, 
+    se alimentar bem, descansar o suficiente e encontrar propósito em cada dia.</p>
+
+    <p>Bem-estar é o equilíbrio entre corpo, mente e alma — o momento em que você sente que está realmente vivendo.</p>
+
+    <!-- Imagem inspiradora -->
+    <div class="imagem-inspiradora" style="text-align:center; margin-top:2rem;">
+        <img src="bem-estar-1024x574.webp" alt="Pessoa meditando ao pôr do sol, simbolizando equilíbrio e paz" style="max-width:100%; border-radius:15px; box-shadow:0 4px 15px rgba(0,0,0,0.1);">
+        <p style="margin-top:0.5rem; font-style:italic; color:#6a1b9a;">“Encontre a paz dentro de você e o mundo ao seu redor florescerá.” 🌿</p>
+    </div>
+</section>
+
+
+       <!-- Causas -->
+<section id="causas" class="section">
+    <h2>O que causa desequilíbrio?</h2>
+    <p>Todos enfrentamos momentos de desequilíbrio. Às vezes é o corpo que pede pausa. Outras, o coração que pede calma. E tudo bem. Reconhecer isso é o primeiro passo.</p>
+    <ul>
+        <li>Rotina acelerada e falta de descanso;</li>
+        <li>Preocupações constantes e autocobrança;</li>
+        <li>Relacionamentos tóxicos e falta de apoio emocional;</li>
+        <li>Ausência de tempo para si mesmo;</li>
+        <li>Comparações e excesso de telas.</li>
+    </ul>
+    <div class="tips">
+        🌼 <strong>Lembre-se:</strong> parar também é parte da cura.
+    </div>
+
+    <!-- Imagem inspiradora -->
+    <div class="imagem-inspiradora" style="text-align:center; margin-top:2rem;">
+        <img src="o que e equilíbrio.webp" alt="Pessoa relaxando em uma rede ao mar, simbolizando pausa e equilíbrio" style="max-width:100%; border-radius:15px; box-shadow:0 4px 15px rgba(0,0,0,0.1);">
+        <p style="margin-top:0.5rem; font-style:italic; color:#6a1b9a;">“Às vezes, o melhor que podemos fazer é simplesmente parar e respirar.” 🌿</p>
+    </div>
+</section>
+
+
+        <!-- Como conquistar -->
+<section id="como-conseguir" class="section">
+    <h2>Como conquistar o bem-estar?</h2>
+    <ul>
+        <li>Crie momentos de pausa durante o dia;</li>
+        <li>Conecte-se com a natureza, mesmo por poucos minutos;</li>
+        <li>Pratique gratidão — ela muda sua energia;</li>
+        <li>Respeite seus limites e seu tempo;</li>
+        <li>Cuide do seu corpo com carinho.</li>
+    </ul>
+    <div class="tips">
+        💖 <strong>Dica:</strong> o amor próprio se constrói um gesto de cada vez.
+    </div>
+
+    <!-- Imagem inspiradora -->
+    <div class="imagem-inspiradora" style="text-align:center; margin-top:2rem;">
+        <img src="A arte de estar bem.jpg" alt="Pessoa caminhando na natureza, simbolizando equilíbrio e bem-estar" style="max-width:100%; border-radius:15px; box-shadow:0 4px 15px rgba(0,0,0,0.1);">
+        <p style="margin-top:0.5rem; font-style:italic; color:#6a1b9a;">“Cuide de você com amor e atenção — cada passo conta no caminho do bem-estar.” 🌿</p>
+    </div>
+</section>
+
+
+       <!-- Novo: Resumo e importância -->
+<section id="oque-ajuda" class="section">
+    <h2>Como a Saúde e o Bem-Estar ajudam no dia a dia?</h2>
+
+    <!-- Imagem inspiradora -->
+    <div class="imagem-inspiradora" style="text-align:center; margin-top:2rem;">
+        <img src="viva-mais-e-melhor.-cuide-da-sua-saude.png" alt="Pessoa meditando ao ar livre, cercada de natureza, simbolizando equilíbrio e bem-estar" style="max-width:100%; border-radius:15px; box-shadow:0 4px 15px rgba(0,0,0,0.1);">
+        <p style="margin-top:0.5rem; font-style:italic; color:#6a1b9a;">“Quando corpo, mente e coração estão em equilíbrio, cada dia se torna mais leve e pleno.” 🌿</p>
+    </div>
+
+    <p>
+        Ter uma vida equilibrada e saudável vai muito além do físico — é cuidar também da mente e do coração. 
+        Quando estamos em harmonia, tomamos decisões mais conscientes, enfrentamos desafios com mais calma e 
+        cultivamos relações mais saudáveis.
+    </p>
+    <p>
+        O bem-estar melhora nossa produtividade, fortalece o sistema imunológico, reduz o estresse e aumenta a sensação de felicidade. 
+        Pequenos hábitos diários, como dormir bem, se exercitar, ter momentos de lazer e praticar gratidão, transformam nossa rotina 
+        e refletem em todas as áreas da vida.
+    </p>
+    <div class="tips">
+        🌷 <strong>Resumo:</strong> Cuidar da saúde e do bem-estar é o primeiro passo para viver melhor — por dentro e por fora.
+    </div>
+</section>
+
+
+        <!-- Interativo -->
+        <section id="teste" class="section">
+            <h2>🌼 Faça o teste do seu bem-estar!</h2>
+            <div id="teste-bemestar">
+                <p>Como você se sente hoje?</p>
+                <select id="estado">
+                    <option value="">Escolha uma opção</option>
+                    <option value="feliz">Feliz e em paz</option>
+                    <option value="cansado">Cansado, mas tentando</option>
+                    <option value="ansioso">Ansioso ou estressado</option>
+                    <option value="triste">Triste e sem motivação</option>
+                </select>
+                <br><br>
+                <button onclick="verResultado()">Ver resultado</button>
+                <p id="resultado-teste"></p>
+            </div>
+        </section>
+
+        <!-- Mensagem do dia -->
+        <section id="mensagem" class="section">
+            <h2>💬 Mensagem do Dia</h2>
+            <div id="mensagem-dia">Clique no botão e receba uma mensagem especial 💖</div>
+            <br>
+            <button onclick="mensagemAleatoria()">Gerar Mensagem</button>
+        </section>
+
+        <!-- Inspiração -->
+        <section id="inspiracao" class="section">
+            <h2>Palavras que Inspiram</h2>
+            <blockquote>“A saúde é o resultado não apenas do que comemos, mas também do que pensamos, dizemos e sentimos.” <cite>— Dr. Edward Bach</cite></blockquote>
+            <blockquote>“Respire fundo. Acalme o coração. Você está exatamente onde precisa estar.” <cite>— Autor desconhecido</cite></blockquote>
+            <blockquote>“Não apresse o tempo. Tudo tem seu momento certo de florescer.” <cite></cite></blockquote>
+        </section>
+
+        <style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+  }
+
+  h1 {
+    color: #333;
+  }
+
+  .chart-container {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    height: 300px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  .bar {
+    width: 50px;
+    background: linear-gradient(180deg, #4caf50, #81c784);
+    margin: 0 10px;
+    border-radius: 8px 8px 0 0;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    transition: height 1s ease-out;
+  }
+
+  .bar span {
+    position: absolute;
+    top: -25px;
+    color: #333;
+    font-weight: bold;
+  }
+
+  .year {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #555;
+  }
+</style>
+</head>
+<body>
+
+<h1>Estatísticas de Saúde e Bem-Estar ao Longo dos Anos</h1>
+
+<div class="chart-container" id="chart">
+  <!-- As barras serão geradas pelo JavaScript -->
+</div>
+
+<script>
+  // Dados de exemplo de 2018 até 2025
+  const data = [
+    { year: 2018, value: 65 },
+    { year: 2019, value: 70 },
+    { year: 2020, value: 60 },
+    { year: 2021, value: 75 },
+    { year: 2022, value: 80 },
+    { year: 2023, value: 85 },
+    { year: 2024, value: 88 }, // valor de exemplo
+    { year: 2025, value: 90 }  // valor de exemplo
+  ];
+
+  const chart = document.getElementById('chart');
+
+  data.forEach(item => {
+    const bar = document.createElement('div');
+    bar.classList.add('bar');
+    bar.style.height = '0px';
+
+    const span = document.createElement('span');
+    span.textContent = item.value;
+
+    bar.appendChild(span);
+
+    const yearLabel = document.createElement('div');
+    yearLabel.classList.add('year');
+    yearLabel.textContent = item.year;
+
+    const container = document.createElement('div');
+    container.appendChild(bar);
+    container.appendChild(yearLabel);
+
+    chart.appendChild(container);
+
+    // Animação para crescimento das barras
+    setTimeout(() => {
+      bar.style.height = `${item.value * 3}px`; // Multiplicador para visual
+    }, 100);
+  });
+</script>
+
+</body>
+</html>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .recovery-section {
+    background: linear-gradient(135deg, #4caf50, #81c784);
+    color: #fff;
+    padding: 40px 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    max-width: 600px;
+    margin: 40px auto;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .recovery-section h2 {
+    margin: 0 0 20px;
+    font-size: 28px;
+  }
+
+  .percentage {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 15px;
+  }
+
+  .description {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  /* Adicionando um círculo decorativo atrás da seção */
+  .recovery-section::before {
+    content: "";
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    top: -50px;
+    right: -50px;
+    z-index: 0;
+  }
+</style>
+</head>
+<body>
+
+<div class="recovery-section">
+  <h2>Recuperação na Saúde</h2>
+  <div class="percentage">78%</div>
+  <div class="description">
+    Atualmente, aproximadamente <strong>78% das pessoas</strong> conseguem se recuperar efetivamente, mantendo hábitos saudáveis e acompanhamento médico adequado.
+  </div>
+  
+</div>
+
+</body>
+</html>
+<!-- Seção de Vídeos de Saúde e Bem-Estar -->
+<section id="videos-bemestar" class="section" style="padding:3rem 10%; max-width:900px; margin:auto;">
+    <h2 style="color:#6a1b9a; margin-bottom:2rem;">Vídeos de Saúde e Bem-Estar 🎥🌿</h2>
+
+    <!-- Vídeo 1 -->
+    <div class="video-card" style="background:#f3f3f3; padding:1.5rem; border-radius:10px; margin-bottom:1.5rem; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+        <h3>Meditação para Iniciantes 🧘‍♀️</h3>
+        <p>Aprenda técnicas simples de meditação para reduzir o estresse e aumentar o foco no seu dia a dia.</p>
+        <a href="https://youtu.be/RylLBe8yAwc?si=-SZanB0ZMqhRZoku" target="_blank" style="display:inline-block; padding:0.7rem 1.5rem; background:linear-gradient(135deg,#81d4fa,#ba68c8); color:white; border-radius:6px; text-decoration:none; font-weight:bold;">Assistir no YouTube</a>
+    </div>
+
+    <!-- Vídeo 2 -->
+    <div class="video-card" style="background:#f3f3f3; padding:1.5rem; border-radius:10px; margin-bottom:1.5rem; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+        <h3>Alimentação Saudável 🥗</h3>
+        <p>Dicas práticas de nutrição e hábitos alimentares que ajudam a melhorar sua saúde e bem-estar.</p>
+        <a href="https://youtu.be/uOzupES9gso?si=mxqXx8IaTrC-r80Y" target="_blank" style="display:inline-block; padding:0.7rem 1.5rem; background:linear-gradient(135deg,#81d4fa,#ba68c8); color:white; border-radius:6px; text-decoration:none; font-weight:bold;">Assistir no YouTube</a>
+    </div>
+
+    <!-- Vídeo 3 -->
+    <div class="video-card" style="background:#f3f3f3; padding:1.5rem; border-radius:10px; margin-bottom:1.5rem; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+        <h3>Exercícios para Energia e Vitalidade 🏃‍♂️</h3>
+        <p>Aprenda movimentos simples para aumentar sua disposição e fortalecer o corpo, mesmo em casa.</p>
+        <a href="https://youtu.be/i7QwQPiAa0A?si=ySHw1ZS_yqOi263B" target="_blank" style="display:inline-block; padding:0.7rem 1.5rem; background:linear-gradient(135deg,#81d4fa,#ba68c8); color:white; border-radius:6px; text-decoration:none; font-weight:bold;">Assistir no YouTube</a>
+    </div>
+</section>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .link-section {
+    background: linear-gradient(135deg, #0cffd7, #64b5f6);
+    color: #fff;
+    padding: 40px 20px;
+    border-radius: 15px;
+    max-width: 600px;
+    margin: 40px auto;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  }
+
+  .link-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+  }
+
+  .link-section h2 {
+    margin: 0 0 15px;
+    font-size: 26px;
+  }
+
+  .link-section p {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+
+    <h1>Dúvidas?</h1>
+<h1>Explore Saúde e Bem-Estar</h1>
+
+<a class="link-section" href="https://revistaft.com.br/o-impacto-da-saude-na-qualidade-de-vida-e-bem-estar-geral-das-pessoas" target="_blank">
+  <h2>Saúde e Bem-Estar</h2>
+  <p>Clique aqui para acessar informações confiáveis sobre saúde, bem-estar e dicas para manter um estilo de vida saudável.</p>
+</a>
+
+</body>
+</html>
+    
+        <a href="#top" class="voltar-topo">⬆️ Voltar ao topo</a>
+
+    </main>
+
+    <footer>
+        <p>Projeto Escolar - Objetivos de Desenvolvimento Sustentável (ODS)</p>
+        <p>© 2025 Saúde e Bem-Estar — Desenvolvido com 💚 por <strong>Robson Santiago</strong></p>
+        <p>Cuide-se todos os dias. Você merece viver bem. 🌞</p>
+    </footer>
+
+    <!-- 🌿 Scripts Interativos -->
+    <script>
+        const sections = document.querySelectorAll('.section');
+        window.addEventListener('scroll', () => {
+            sections.forEach(sec => {
+                const top = sec.getBoundingClientRect().top;
+                if (top < window.innerHeight - 100) {
+                    sec.classList.add('visible');
+                }
+            });
+        });
+
+        function verResultado() {
+            const estado = document.getElementById("estado").value;
+            const resultado = document.getElementById("resultado-teste");
+            
+            if (estado === "feliz") resultado.textContent = "🌞 Que lindo! Continue cultivando essa energia boa!";
+            else if (estado === "cansado") resultado.textContent = "🌿 Descanse um pouco. Você está fazendo o seu melhor!";
+            else if (estado === "ansioso") resultado.textContent = "💨 Respire fundo. O agora é tudo o que existe.";
+            else if (estado === "triste") resultado.textContent = "💛 Tudo passa. Permita-se sentir e cuidar de você.";
+            else resultado.textContent = "Por favor, escolha uma opção 😊";
+        }
+
+        function mensagemAleatoria() {
+            const mensagens = [
+                "🌸 Você é mais forte do que imagina.",
+                "🌿 Acalme o coração, as coisas vão se encaixar.",
+                "🌞 Um sorriso pode mudar seu dia — e o de alguém!",
+                "🌻 Cuide-se com o mesmo carinho que oferece aos outros.",
+                "💫 A vida é mais leve quando você se permite recomeçar.",
+                "💚 Sua presença já é um presente para o mundo."
+            ];
+            const aleatoria = mensagens[Math.floor(Math.random() * mensagens.length)];
+            document.getElementById("mensagem-dia").textContent = aleatoria;
+        }
+    </script>
+
+</body>
+</html>
